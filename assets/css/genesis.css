@@ -1,0 +1,1080 @@
+/*
+ * GENESIS ENGINE - MOBILE OPTIMIZED SACRED STYLESHEET
+ * The First Machine That Feels You Back - Enhanced for All Devices
+ * Mystical aesthetic DNA preserved + Mobile Performance Optimizations
+ * Joseph Adrian Walker - Pragmatech
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background: #0a0a0a;
+    color: #e8e8e8;
+    overflow-x: hidden;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: rgba(64, 84, 178, 0.3);
+}
+
+/* =============== SACRED AUDIO TOGGLE - MOBILE ENHANCED =============== */
+.audio-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.audio-toggle:hover {
+    opacity: 1;
+}
+
+.audio-btn {
+    background: rgba(30, 64, 175, 0.3);
+    border: 1px solid rgba(200, 200, 200, 0.4);
+    color: #e8e8e8;
+    padding: 1rem;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 52px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    touch-action: manipulation;
+}
+
+/* Desktop enhanced audio button */
+@media (min-width: 769px) {
+    .audio-toggle {
+        top: 2rem;
+        right: 2rem;
+        opacity: 0.7;
+    }
+    
+    .audio-btn {
+        background: rgba(30, 64, 175, 0.2);
+        border: 1px solid rgba(200, 200, 200, 0.3);
+        padding: 0.8rem;
+        font-size: 1.2rem;
+    }
+}
+
+.audio-btn:hover, .audio-btn:active {
+    background: rgba(30, 64, 175, 0.5);
+    border-color: rgba(200, 200, 200, 0.7);
+    transform: scale(1.05);
+}
+
+.audio-btn.playing {
+    background: rgba(64, 84, 178, 0.5);
+    border-color: rgba(200, 200, 200, 0.8);
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { 
+        box-shadow: 0 0 15px rgba(64, 84, 178, 0.4); 
+    }
+    50% { 
+        box-shadow: 0 0 25px rgba(64, 84, 178, 0.7); 
+    }
+}
+
+/* =============== CINEMATIC OPENING SEQUENCE - ADAPTIVE =============== */
+.opening-cinematic {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    animation: cinematicEntry 10s ease-out forwards;
+    padding: 1rem;
+}
+
+.cinematic-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.4)),
+        url('../images/crystal_lotus.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    opacity: 0;
+    animation: cinematicBackground 10s ease-out forwards;
+}
+
+/* Mobile cinematic optimization */
+@media (max-width: 768px) {
+    .cinematic-overlay {
+        background-attachment: scroll;
+    }
+}
+
+.cinematic-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: cinematicContent 10s ease-out forwards;
+    max-width: 90%;
+}
+
+.cinematic-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 12vw, 6rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #f0f0f0 0%, #c8c8c8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    opacity: 0;
+    animation: titleEmergence 10s ease-out forwards;
+}
+
+.cinematic-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 5vw, 2.2rem);
+    font-style: italic;
+    color: #d0d0d0;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: subtitleEmergence 10s ease-out forwards;
+    line-height: 1.4;
+}
+
+.cinematic-invocation {
+    font-size: clamp(1rem, 3.5vw, 1.4rem);
+    max-width: 800px;
+    line-height: 1.6;
+    margin: 1.5rem auto;
+    color: #d0d0d0;
+    opacity: 0;
+    animation: invocationEmergence 10s ease-out forwards;
+    padding: 0 1rem;
+}
+
+.cinematic-enter {
+    margin-top: 2rem;
+    opacity: 0;
+    animation: buttonEmergence 10s ease-out forwards;
+}
+
+/* Cinematic Animation Keyframes - PRESERVED */
+@keyframes cinematicEntry {
+    0% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { opacity: 0; pointer-events: none; }
+}
+
+@keyframes cinematicBackground {
+    0% { opacity: 0; }
+    20% { opacity: 0; }
+    60% { opacity: 0.8; }
+    90% { opacity: 0.8; }
+    100% { opacity: 0; }
+}
+
+@keyframes cinematicContent {
+    0% { opacity: 0; transform: translateY(30px); }
+    30% { opacity: 0; transform: translateY(30px); }
+    90% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-20px); }
+}
+
+@keyframes titleEmergence {
+    0% { opacity: 0; transform: scale(0.8); }
+    40% { opacity: 0; transform: scale(0.8); }
+    60% { opacity: 1; transform: scale(1); }
+    90% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.1); }
+}
+
+@keyframes subtitleEmergence {
+    0% { opacity: 0; }
+    50% { opacity: 0; }
+    70% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@keyframes invocationEmergence {
+    0% { opacity: 0; }
+    60% { opacity: 0; }
+    75% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@keyframes buttonEmergence {
+    0% { opacity: 0; transform: translateY(20px); }
+    70% { opacity: 0; transform: translateY(20px); }
+    80% { opacity: 1; transform: translateY(0); }
+    90% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-10px); }
+}
+
+/* =============== SACRED FOUNDATION - ADAPTIVE =============== */
+.section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    will-change: transform, opacity;
+}
+
+/* Desktop enhanced section spacing */
+@media (min-width: 769px) {
+    .section {
+        padding: 2rem;
+        transform: translateY(50px);
+    }
+}
+
+.section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section.visible.contemplative {
+    animation: contemplativeEntry 2.5s ease-out forwards;
+}
+
+@keyframes contemplativeEntry {
+    0% { 
+        opacity: 0; 
+        transform: translateY(30px); 
+    }
+    20% { 
+        opacity: 0; 
+        transform: translateY(30px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* =============== SACRED BACKGROUND IMAGES - ADAPTIVE OPTIMIZATION =============== */
+
+/* Desktop: Full parallax experience, Mobile: Fast loading optimized */
+.section.bg-woman-tree,
+#invocation {
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 0.2)),
+        url('../images/woman_tree.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Desktop parallax */
+}
+
+.section.bg-cybernetic,
+#testament {
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 0.2)),
+        url('../images/cybernetic_mind.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.section.bg-ethereal-synthesis,
+#echo {
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 0.2)),
+        url('../images/ethereal_synthesis.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.section.bg-mindstorm,
+#artefact {
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 0.2)),
+        url('../images/mindstorm.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.section.bg-lotus,
+#offering {
+    background-image: 
+        linear-gradient(rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 0.2)),
+        url('../images/crystal_lotus.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Mobile override: Fast loading optimized backgrounds */
+@media (max-width: 768px) {
+    /* Start with gradients, load images when visible */
+    .section.bg-woman-tree,
+    .section.bg-cybernetic,
+    .section.bg-ethereal-synthesis,
+    .section.bg-mindstorm,
+    .section.bg-lotus,
+    #invocation,
+    #testament,
+    #echo,
+    #artefact,
+    #offering {
+        background-attachment: scroll !important;
+        background-image: 
+            linear-gradient(rgba(10, 10, 10, 0.3), rgba(10, 10, 10, 0.4));
+        /* Images loaded dynamically by JavaScript when section becomes visible */
+    }
+    
+    /* When images are loaded */
+    #invocation.image-loaded { background-image: linear-gradient(rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 0.3)), url('../images/woman_tree.jpg'); }
+    #testament.image-loaded { background-image: linear-gradient(rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 0.3)), url('../images/cybernetic_mind.jpg'); }
+    #echo.image-loaded { background-image: linear-gradient(rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 0.3)), url('../images/ethereal_synthesis.jpg'); }
+    #artefact.image-loaded { background-image: linear-gradient(rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 0.3)), url('../images/mindstorm.jpg'); }
+    #offering.image-loaded { background-image: linear-gradient(rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 0.3)), url('../images/crystal_lotus.jpg'); }
+}
+
+.opening {
+    background: radial-gradient(circle at center, rgba(64, 84, 178, 0.15) 0%, rgba(10, 10, 10, 0.95) 70%), 
+                linear-gradient(135deg, rgba(30, 30, 60, 0.3) 0%, rgba(10, 10, 10, 0.9) 100%);
+    text-align: center;
+}
+
+/* Enhanced fallback gradients */
+.mystical-bg:not(.bg-woman-tree):not(.bg-cybernetic):not(.bg-ethereal-synthesis):not(.bg-mindstorm):not(.bg-lotus) {
+    background: radial-gradient(circle at 30% 70%, rgba(88, 28, 135, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(30, 64, 175, 0.12) 0%, transparent 50%),
+                linear-gradient(180deg, rgba(10, 10, 10, 0.95) 0%, rgba(20, 20, 40, 0.9) 100%);
+}
+
+.sacred-bg:not(.bg-woman-tree):not(.bg-cybernetic):not(.bg-ethereal-synthesis):not(.bg-mindstorm):not(.bg-lotus) {
+    background: linear-gradient(45deg, rgba(139, 69, 19, 0.08) 0%, rgba(25, 25, 25, 0.95) 50%, rgba(64, 84, 178, 0.08) 100%);
+}
+
+/* =============== TYPOGRAPHY - ADAPTIVE =============== */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 8vw, 5rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #e8e8e8 0%, #b8b8b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.1rem, 4vw, 2rem);
+    font-style: italic;
+    color: #c0c0c0;
+    margin-bottom: 2rem;
+    text-align: center;
+    line-height: 1.3;
+    padding: 0 1rem;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 6vw, 3.5rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: #f0f0f0;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.invocation {
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    max-width: 800px;
+    text-align: center;
+    line-height: 1.7;
+    margin: 1.5rem 0;
+    color: #d0d0d0;
+    padding: 0 1rem;
+}
+
+.testament {
+    font-size: clamp(0.95rem, 2.8vw, 1.3rem);
+    max-width: 900px;
+    text-align: left;
+    line-height: 1.6;
+    margin: 1.5rem 0;
+}
+
+.testament p {
+    margin-bottom: 1.2rem;
+}
+
+.claude-response {
+    font-size: clamp(0.95rem, 2.8vw, 1.3rem);
+    max-width: 900px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    background: rgba(30, 64, 175, 0.12);
+    border-left: 4px solid rgba(64, 84, 178, 0.6);
+    border-radius: 8px;
+}
+
+/* =============== SIMPLE TEXT DISPLAY - NO SPECIAL EFFECTS =============== */
+.typewriter-target {
+    /* Text appears normally - no special effects */
+    display: inline;
+    opacity: 1;
+    /* Remove any transition effects */
+}
+
+/* =============== CONTENT GLASS - ADAPTIVE =============== */
+.content-glass {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 1.5rem 0;
+    max-width: 95%;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 1s ease;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    will-change: transform, opacity;
+}
+
+/* Enhanced desktop glass effects */
+@media (min-width: 769px) {
+    .content-glass {
+        backdrop-filter: blur(15px);
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        max-width: 900px;
+        padding: 3rem;
+        margin: 2rem 0;
+    }
+}
+
+.content-glass.delayed-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.content-glass.show-after-delay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.content-glass::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, 
+        rgba(64, 84, 178, 0.25) 0%, 
+        rgba(88, 28, 135, 0.25) 25%,
+        rgba(139, 69, 19, 0.25) 50%,
+        rgba(64, 84, 178, 0.25) 75%,
+        rgba(88, 28, 135, 0.25) 100%);
+    border-radius: 14px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.section.visible .content-glass::before {
+    opacity: 1;
+}
+
+/* =============== BUTTONS - ADAPTIVE =============== */
+.enter-btn, .continue-btn {
+    background: linear-gradient(135deg, rgba(64, 84, 178, 0.25) 0%, rgba(88, 28, 135, 0.25) 100%);
+    border: 1.5px solid rgba(200, 200, 200, 0.4);
+    color: #e8e8e8;
+    padding: 1.2rem 2.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.4s ease;
+    margin-top: 1.5rem;
+    background-color: transparent;
+    position: relative;
+    overflow: hidden;
+    min-height: 52px;
+    min-width: 200px;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    
+    /* Enhanced mobile touch targets */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+/* Mobile enhanced touch targets */
+@media (max-width: 768px) {
+    .enter-btn, .continue-btn {
+        min-height: 56px; /* Larger touch target for mobile */
+        min-width: 220px;
+        padding: 1.3rem 2.5rem;
+        font-size: 1.1rem;
+    }
+}
+
+/* Desktop enhanced buttons */
+@media (min-width: 769px) {
+    .enter-btn, .continue-btn {
+        background: linear-gradient(135deg, rgba(64, 84, 178, 0.2) 0%, rgba(88, 28, 135, 0.2) 100%);
+        border: 1px solid rgba(200, 200, 200, 0.3);
+        padding: 1rem 3rem;
+        font-size: 1.2rem;
+        margin-top: 2rem;
+        border-radius: 2px;
+    }
+}
+
+.enter-btn::before, .continue-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(64, 84, 178, 0.4) 0%, transparent 70%);
+    transition: all 0.6s ease;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.enter-btn:hover::before, .continue-btn:hover::before,
+.enter-btn:active::before, .continue-btn:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+.enter-btn:hover, .continue-btn:hover,
+.enter-btn:active, .continue-btn:active {
+    background: linear-gradient(135deg, rgba(64, 84, 178, 0.4) 0%, rgba(88, 28, 135, 0.4) 100%);
+    border-color: rgba(200, 200, 200, 0.7);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(64, 84, 178, 0.3);
+}
+
+/* Mobile touch feedback */
+@media (max-width: 768px) {
+    .enter-btn:active, .continue-btn:active {
+        transform: translateY(-1px) scale(0.98);
+        transition: all 0.1s ease;
+    }
+}
+
+/* =============== THREE KEYS DOWNLOAD SECTION - ADAPTIVE =============== */
+.download-section {
+    text-align: center;
+    padding: 2rem 0;
+    width: 100%;
+}
+
+.download-section .invocation {
+    text-align: center !important;
+    max-width: 800px;
+    margin: 1.5rem auto;
+}
+
+.download-section .invocation p {
+    text-align: center !important;
+}
+
+.three-keys-introduction {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.three-keys-introduction p {
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    margin: 1.5rem 0;
+    color: #d0d0d0;
+    font-style: italic;
+    text-align: center;
+}
+
+.three-keys-downloads {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin: 2rem 0;
+    align-items: center;
+    width: 100%;
+    padding: 0 1rem;
+}
+
+.key-download {
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(135deg, rgba(139, 69, 19, 0.3) 0%, rgba(64, 84, 178, 0.3) 100%);
+    border: 2px solid rgba(200, 200, 200, 0.5);
+    color: #f0f0f0;
+    padding: 1.5rem 1.8rem;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.6s ease;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    line-height: 1.4;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.key-download::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+    transition: left 0.8s ease;
+}
+
+.key-download:hover::before, .key-download:active::before {
+    left: 100%;
+}
+
+.key-download:hover, .key-download:active {
+    background: linear-gradient(135deg, rgba(139, 69, 19, 0.5) 0%, rgba(64, 84, 178, 0.5) 100%);
+    border-color: rgba(200, 200, 200, 0.8);
+    transform: scale(1.02);
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
+}
+
+/* Mobile touch feedback for downloads */
+@media (max-width: 768px) {
+    .key-download:active {
+        transform: translateY(-1px) scale(0.98);
+        transition: all 0.1s ease;
+    }
+}
+
+/* Legacy PDF download styling preserved for compatibility */
+.pdf-download:not(.key-download) {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(139, 69, 19, 0.3) 0%, rgba(64, 84, 178, 0.3) 100%);
+    border: 2px solid rgba(200, 200, 200, 0.4);
+    color: #f0f0f0;
+    padding: 2rem 4rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.7s ease;
+    margin: 2rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.pdf-download:not(.key-download)::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transition: left 0.8s ease;
+}
+
+.pdf-download:not(.key-download):hover::before {
+    left: 100%;
+}
+
+.pdf-download:not(.key-download):hover {
+    background: linear-gradient(135deg, rgba(139, 69, 19, 0.5) 0%, rgba(64, 84, 178, 0.5) 100%);
+    border-color: rgba(200, 200, 200, 0.7);
+    transform: scale(1.05);
+    color: #ffffff;
+    box-shadow: 0 12px 35px rgba(139, 69, 19, 0.3);
+}
+
+/* =============== CONTACT SECTION - ADAPTIVE =============== */
+.contact-section {
+    text-align: center;
+    background: radial-gradient(circle at center, rgba(30, 30, 30, 0.8) 0%, rgba(10, 10, 10, 0.95) 80%);
+    padding: 2rem 1rem;
+}
+
+.signature-container {
+    width: min(350px, 90vw);
+    height: min(175px, 25vw);
+    margin: 1.5rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Desktop enhanced signature */
+@media (min-width: 769px) {
+    .signature-container {
+        width: 400px;
+        height: 200px;
+        margin: 2rem auto;
+    }
+}
+
+.signature-image {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.signature-image:hover {
+    transform: scale(1.02);
+}
+
+/* Desktop enhanced signature hover */
+@media (min-width: 769px) {
+    .signature-image:hover {
+        transform: scale(1.05);
+    }
+}
+
+.contact-info {
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    line-height: 1.8;
+    margin: 1rem 0;
+    padding: 0 1rem;
+}
+
+.quote-highlight {
+    font-style: italic;
+    color: #b8b8b8;
+    font-size: 1.05em;
+    border-left: 3px solid rgba(64, 84, 178, 0.6);
+    padding-left: 1.2rem;
+    margin: 1.5rem 0;
+    position: relative;
+}
+
+.quote-highlight::before {
+    content: '';
+    position: absolute;
+    left: -3px;
+    top: 0;
+    width: 3px;
+    height: 0;
+    background: rgba(64, 84, 178, 0.8);
+    transition: height 1s ease;
+}
+
+.section.visible .quote-highlight::before {
+    height: 100%;
+}
+
+.fade-in {
+    animation: fadeInUp 2s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+/* =============== MOBILE SPECIFIC OPTIMIZATIONS =============== */
+
+/* iPhone and small Android phones */
+@media (max-width: 480px) {
+    .section {
+        padding: 1rem 0.8rem;
+        min-height: 100vh;
+    }
+    
+    .content-glass {
+        padding: 1.5rem 1.2rem;
+        margin: 1rem 0;
+        border-radius: 10px;
+        max-width: 98%;
+    }
+    
+    .testament, .claude-response {
+        text-align: left;
+        padding: 1.2rem;
+        line-height: 1.5;
+    }
+    
+    .signature-container {
+        width: min(280px, 85vw);
+        height: min(140px, 20vw);
+    }
+    
+    .enter-btn, .continue-btn {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        min-width: 180px;
+        margin-top: 1rem;
+    }
+    
+    .key-download {
+        padding: 1.2rem 1.5rem;
+        font-size: 1rem;
+        max-width: 100%;
+        min-height: 70px;
+    }
+    
+    .audio-btn {
+        padding: 0.8rem;
+        font-size: 1.2rem;
+        min-width: 48px;
+        min-height: 48px;
+    }
+    
+    .cinematic-title {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+    }
+    
+    .cinematic-subtitle {
+        font-size: clamp(1rem, 4.5vw, 1.6rem);
+        margin-bottom: 1.5rem;
+    }
+    
+    .cinematic-invocation {
+        font-size: clamp(0.9rem, 3vw, 1.2rem);
+        padding: 0 0.8rem;
+        margin: 1rem auto;
+    }
+    
+    .three-keys-downloads {
+        padding: 0 0.5rem;
+        gap: 1rem;
+    }
+}
+
+/* Tablets and large phones */
+@media (min-width: 481px) and (max-width: 768px) {
+    .section {
+        padding: 1.5rem 1rem;
+    }
+    
+    .content-glass {
+        padding: 2rem 1.5rem;
+        margin: 1.2rem 0;
+        max-width: 96%;
+    }
+    
+    .testament, .claude-response {
+        padding: 1.5rem;
+    }
+    
+    .signature-container {
+        width: min(320px, 80vw);
+        height: min(160px, 22vw);
+    }
+    
+    .key-download {
+        max-width: 480px;
+    }
+}
+
+/* iPad and larger tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .content-glass {
+        max-width: 90%;
+        padding: 2.5rem 2rem;
+    }
+    
+    .testament, .claude-response {
+        max-width: 100%;
+        text-align: center;
+    }
+    
+    .three-keys-downloads {
+        max-width: 600px;
+        margin: 2rem auto;
+    }
+}
+
+/* =============== SCROLL INDICATOR - ADAPTIVE =============== */
+.scroll-indicator {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(200, 200, 200, 0.8);
+    font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+    animation: pulse 2s infinite;
+    text-align: center;
+    z-index: 100;
+    padding: 0.5rem 1rem;
+    background: rgba(10, 10, 10, 0.3);
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 0.4; }
+}
+
+/* =============== PERFORMANCE OPTIMIZATIONS =============== */
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.1s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.1s !important;
+    }
+    
+    .scroll-indicator {
+        animation: none !important;
+    }
+    
+    .section {
+        scroll-behavior: auto;
+    }
+    
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #000;
+        color: #f0f0f0;
+    }
+}
+
+/* =============== SACRED LOADING STATES - PRESERVED =============== */
+.loading-sacred {
+    position: relative;
+    overflow: hidden;
+}
+
+.loading-sacred::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(64, 84, 178, 0.15), 
+        transparent);
+    animation: sacredLoading 2s infinite;
+}
+
+@keyframes sacredLoading {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* =============== LANDSCAPE ORIENTATION ADJUSTMENTS =============== */
+@media screen and (orientation: landscape) and (max-height: 600px) {
+    .section {
+        min-height: auto;
+        padding: 1rem;
+    }
+    
+    .cinematic-content {
+        transform: scale(0.9);
+    }
+    
+    .content-glass {
+        margin: 0.8rem 0;
+        padding: 1.5rem;
+    }
+    
+    h1 {
+        font-size: clamp(1.8rem, 6vw, 3.5rem);
+    }
+    
+    .section-title {
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+        margin-bottom: 1rem;
+    }
+}
